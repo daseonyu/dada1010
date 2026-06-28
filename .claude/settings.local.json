@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ':*)",
+      "Bash(python3:*)",
+      "Bash(sed 's/\\\\.pdf//')",
+      "Bash(sed 's/stt\\\\.txt//')",
+      "Read(//tmp/**)",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/agents\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/semiconductor-eval-orchestrator/references\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/rubric-loader\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/trainee-evaluator/references\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/report-generator/scripts\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/semiconductor-eval-3way-orchestrator\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/presentation-skill-evaluator\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/material-evaluator\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/tech-content-evaluator\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/tech-content-evaluator/references\")",
+      "Bash(mkdir -p \"C:/2차 평가 신규 프로그램 개발/.claude/skills/presentation-skill-evaluator/references\")",
+      "mcp__ide__executeCode",
+      "Bash(pip install:*)",
+      "Bash(where python:*)",
+      "Bash(where python3:*)",
+      "Bash(where pip:*)",
+      "Bash(where pip3:*)",
+      "Bash(python:*)",
+      "Bash(ls \"C:/2차 평가 신규 프로그램 개발/평가결과/1차평가_1회차/\"eval_*.json)",
+      "Bash(ls \"C:/2차 평가 신규 프로그램 개발/평가결과/1차평가_2회차/\"eval_*.json)",
+      "Bash(sort -t_ -k2 -n)",
+      "Skill(update-config)",
+      "Bash(iconv -f utf-8 -t utf-8)",
+      "Bash(ls \"C:/2차 평가 신규 프로그램 개발/평가결과/2차평가_5회차/\"*.xlsx)",
+      "Bash(iconv -f euc-kr -t utf-8)",
+      "Bash(chcp 65001)",
+      "Bash(Get-Content \"C:\\\\2차 평가 신규 프로그램 개발\\\\평가결과\\\\v45테스트_1회차\\\\eval_1.json\")",
+      "Bash(iconv -f utf-8 -t utf-8 -c)"
+    ]
+  }
+}
